@@ -26,7 +26,7 @@ Concise engineering reference and technical interview drill covering power elect
   * Add a **100 Ω – 220 Ω gate resistor** to damp ringing and a **10 kΩ gate-to-source pulldown** so the load stays OFF during MCU reset.
   * Always place a **flyback diode** (e.g., 1N5819 Schottky or 1N4007) reverse-biased across inductive loads (DC motors, fans, relays) to clamp $V = L\frac{di}{dt}$ spikes.
 * **Buck / Boost Converters (e.g., LM2596, 1S 3.7V → 5V Boost):**
-  * Keep the high-$di/dt$ switching loop (input cap → switch → diode → inductor) as tight as possible on the PCB.
+  * Keep the high $di/dt$ switching loop (input cap → switch → diode → inductor) as tight as possible on the PCB.
   * Separate high-current motor ground returns from analog/sensor ground (star ground or partitioned ground pour) to stop MCU brownout resets.
 * **Industrial 12V / 24V Protection Checklist:** Reverse-polarity protection (P-MOSFET or Schottky), TVS diode on external connectors, resettable PTC polyfuse, and galvanic isolation (e.g., isolated MAX485) for off-board buses.
 
